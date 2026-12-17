@@ -1,0 +1,5 @@
+Verilen ödev yönergesini Türkçe analiz et.
+
+Zorunlu gereksinimleri, teslim edilecek dosyaları,
+teslim tarihini, çalışma planını ve belirsiz
+noktaları listele.

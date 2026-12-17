@@ -1,0 +1,29 @@
+[
+  {
+    "scenario": "S1_Acik_Yonerge",
+    "technique": "Structured Output V2",
+    "reference_date": "2026-12-18",
+    "input": "Python kullanarak bir öğrenci takip uygulaması geliştiriniz. Öğrenci ekleme, silme ve listeleme özellikleri bulunmalıdır. Kaynak kodları, proje raporu ve README.md dosyası GitHub üzerinden teslim edilmelidir. Son teslim tarihi 28 Aralık 2026, saat 23.59'dur.",
+    "output": "{\n  \"requirements\": [\n    \"Python kullanarak öğrenci takip uygulaması geliştir\"\n  ],\n  \"deliverables\": [\n    \"Kaynak kodları\",\n    \"Proje raporu\",\n    \"README.md dosyası\"\n  ],\n  \"deadline\": \"28 Aralık 2026, saat 23:59\",\n  \"submission_method\": \"GitHub üzerinden\",\n  \"plan\": [\n    \"Gerekli kütüphaneleri kur\",\n    \"Proje yapısı oluştur\",\n    \"Öğrenci ekleme fonksiyonu geliştir\",\n    \"Öğrenci silme fonksiyonu geliştir\",\n    \"Öğrenci listeleme fonksiyonu geliştir\",\n    \"Kodları test et\",\n    \"Proje raporu hazırla\",\n    \"README.md dosyasını oluştur\",\n    \"GitHub'a kaynak kodları ve diğer dosyaları yükleyin\"\n  ],\n  \"ambiguities\": [\n    \"Proje raporu içeriği ve formatı belirtilmemiş\"\n  ],\n  \"checklist\": [\n    \"Python uygulaması geliştirildi mi?\",\n    \"Öğrenci ekleme, silme ve listeleme özellikleri var mı?\",\n    \"Kod test edildi mi?\",\n    \"Proje raporu oluşturuldu mu?\",\n    \"README.md dosyası oluşturuldu mu?\",\n    \"GitHub'a dosyalar yüklenildi mi?\"\n  ]\n}",
+    "duration_seconds": 6.92,
+    "status": "success"
+  },
+  {
+    "scenario": "S2_Eksik_Bilgiler",
+    "technique": "Structured Output V2",
+    "reference_date": "2026-12-18",
+    "input": "Bir makine öğrenmesi modeli geliştiriniz. Modelin başarısını değerlendirin ve sonuçları raporlayın.",
+    "output": "{\n  \"requirements\": [\n    \"Makine öğrenmesi modeli geliştirme\",\n    \"Modelin başarısını değerlendirme\",\n    \"Sonuçları raporlama\"\n  ],\n  \"deliverables\": [\n    \"Makine öğrenmesi modeli\",\n    \"Model değerlendirme raporu\"\n  ],\n  \"deadline\": \"2026-12-25 23:59\",\n  \"submission_method\": \"E-posta ile teslimat\",\n  \"plan\": [\n    \"Veriyi hazırla\",\n    \"Modeli geliştir\",\n    \"Modeli test et\",\n    \"Modelin başarısını değerlendirme\",\n    \"Sonuçları raporla\"\n  ],\n  \"ambiguities\": [\n    \"Veri seti ve modelin belirli gereksinimleri belirtilmemiş\"\n  ],\n  \"checklist\": [\n    \"Veri seti hazır mı?\",\n    \"Makine öğrenmesi modeli geliştirildi mi?\",\n    \"Model test edildi mi?\",\n    \"Modelin başarısı değerlendirildi mi?\",\n    \"Sonuçlar raporlanır mı?\"\n  ]\n}",
+    "duration_seconds": 4.38,
+    "status": "success"
+  },
+  {
+    "scenario": "S3_Karmasik_Yonerge",
+    "technique": "Structured Output V2",
+    "reference_date": "2026-12-18",
+    "input": "En fazla iki kişilik gruplar halinde PostgreSQL kullanarak bir kütüphane yönetim sistemi geliştiriniz. En az beş ilişkili tablo, üç SQL sorgusu ve bir ER diyagramı bulunmalıdır. Web arayüzü isteğe bağlıdır. SQL dosyası, ER diyagramı ve PDF raporu teslim edilecektir. Son teslim 25 Aralık 2026 saat 17.00'dir. Teslim üniversitenin LMS sistemi üzerinden yapılacaktır.",
+    "output": "{\n  \"requirements\": [\n    \"PostgreSQL kullanarak bir kütüphane yönetim sistemi geliştir\",\n    \"En az beş ilişkili tablo\",\n    \"Üç SQL sorgusu\",\n    \"Bir ER diyagramı\"\n  ],\n  \"deliverables\": [\n    \"SQL dosyası\",\n    \"ER diyagramı\",\n    \"PDF raporu\"\n  ],\n  \"deadline\": \"25 Aralık 2026 saat 17:00\",\n  \"submission_method\": \"Üniversitenin LMS sistemi üzerinden\",\n  \"plan\": [\n    \"Grup kurulumu ve roller belirleme\",\n    \"Proje planı oluşturma\",\n    \"Veritabanı yapısı tasarlama (ER diyagramı)\",\n    \"Tablo oluşturma ve ilişkiler belirleme\",\n    \"SQL sorgularının geliştirilmesi ve test edilmesi\",\n    \"Rapor oluşturma\",\n    \"Son kontrol ve teslim\"\n  ],\n  \"ambiguities\": [\n    \"Web arayüzü var mı yok mu belirtilmemiş\"\n  ],\n  \"checklist\": [\n    \"PostgreSQL kullanıldı mı?\",\n    \"En az beş ilişkili tablo var mı?\",\n    \"Üç SQL sorgusu var mı?\",\n    \"ER diyagramı var mı?\",\n    \"SQL dosyası var mı?\",\n    \"PDF raporu var mı?\",\n    \"Tüm gereksinimler karşılandı mı?\"\n  ]\n}",
+    "duration_seconds": 6.09,
+    "status": "success"
+  }
+]
